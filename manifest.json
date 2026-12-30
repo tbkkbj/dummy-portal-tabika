@@ -1,7 +1,6 @@
 {
-  "name": "Portal TABIKA",
-  "short_name": "Portal TABIKA",
-  "description": "Portal Pengurusan & Komunikasi TABIKA",
+  "name": "Demo Portal TABIKA",
+  "short_name": "Demo TABIKA",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
